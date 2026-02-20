@@ -1,0 +1,558 @@
+import React, { useEffect, useState } from "react";
+import Container from "../Components/Container";
+import ProductCard from "../Components/ProductCard";
+import {
+  MdKeyboardDoubleArrowLeft,
+  MdKeyboardDoubleArrowRight,
+} from "react-icons/md";
+
+import MentalHealthIMG1 from "../assets/HomeIMG/benefits-of-orgasms.jpg";
+import { Link } from "react-router";
+
+const SexualHealth = () => {
+  let SexualHealthProduct = [
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+    {
+      id: 1,
+      img: MentalHealthIMG1,
+      title:
+        "Riley Nixon: Biography, Wiki, Age, Height, Measurements, Career And Photos",
+      category: "Celebrities",
+      description:
+        "who is Riley Nixon? Riley Nixon is a popular Canadian adult actress and adult model. She was born on February 13, 1995 in Brandon, Manitoba, Canada. Riley Nixon began her adult career in 2016 as an adult performer. She is",
+    },
+  ];
+  const [currentPage, setCurrentPage] = useState(1);
+  const productsPerPage = 8;
+
+  const totalPages = Math.ceil(SexualHealthProduct.length / productsPerPage);
+
+  const indexOfLastProduct = currentPage * productsPerPage;
+  const indexOfFirstProduct = indexOfLastProduct - productsPerPage;
+
+  const currentProducts = SexualHealthProduct.slice(
+    indexOfFirstProduct,
+    indexOfLastProduct,
+  );
+ useEffect(() => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
+  }, [currentPage]);
+  return (
+    <>
+      <div className=" mb-20 mt-7">
+        <Container>
+          <div className=" flex items-center gap-1 mb-5">
+            <Link to={"/"} className=" font-bold">
+              Home
+            </Link>
+            <div className=" flex items-center">
+              <MdKeyboardDoubleArrowRight />
+              <h3 className=" font-medium">Sexual Health</h3>
+            </div>
+          </div>
+          <h2 className=" text-4xl font-bold mb-6">Sexual Health</h2>
+          <div className="">
+            {currentProducts.map((item) => (
+              <div key={item.id} className="mb-15">
+                <ProductCard item={item} />
+              </div>
+            ))}
+
+            <ul className="flex space-x-3 mt-10 items-center">
+              {/* Prev Button */}
+              <li
+                onClick={() =>
+                  currentPage > 1 && setCurrentPage(currentPage - 1)
+                }
+                className={`flex items-center gap-2 px-3 py-2 rounded-md cursor-pointer font-bold ${
+                  currentPage === 1
+                    ? "bg-gray-200"
+                    : "bg-gray-300 hover:bg-gray-400"
+                }`}
+              >
+                <MdKeyboardDoubleArrowLeft />
+                Prev
+              </li>
+
+              {/* Page Numbers */}
+              {[...Array(totalPages)].map((_, index) => (
+                <li
+                  key={index}
+                  onClick={() => setCurrentPage(index + 1)}
+                  className={`px-4 py-2 rounded-md cursor-pointer font-medium ${
+                    currentPage === index + 1
+                      ? "bg-blue-600 text-white"
+                      : "text-gray-800"
+                  }`}
+                >
+                  {index + 1}
+                </li>
+              ))}
+
+              {/* Next Button */}
+              <li
+                onClick={() =>
+                  currentPage < totalPages && setCurrentPage(currentPage + 1)
+                  
+                }
+                className={`flex items-center gap-2 px-3 py-2 rounded-md cursor-pointer font-bold ${
+                  currentPage === totalPages
+                    ? "bg-gray-200"
+                    : "bg-gray-300 hover:bg-gray-400"
+                }`}
+              >
+                Next
+                <MdKeyboardDoubleArrowRight />
+              </li>
+            </ul>
+          </div>
+        </Container>
+      </div>
+    </>
+  );
+};
+
+export default SexualHealth;
