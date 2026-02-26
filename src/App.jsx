@@ -14,9 +14,8 @@ import WeightGain from "./page/WeightGain";
 import Disease from "./page/Disease";
 import Reviews from "./page/Reviews";
 
-
 function App() {
-  const router =createBrowserRouter([
+  const router = createBrowserRouter([
     {
       path: "/",
       Component: Rootlayout,
@@ -33,16 +32,15 @@ function App() {
         { path: "beuty", Component: BEAUTY },
         { path: "drugs-and-medication", Component: DRUGSANDMEDICATION },
         { path: "celebrities", Component: Celebrities },
-       
       ],
     },
   ]);
 
   return (
     <>
-     <RouterProvider router={router} />
+      <RouterProvider router={router} />
     </>
-  )
+  );
 }
 
-export default App
+export default App;

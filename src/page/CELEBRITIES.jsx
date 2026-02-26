@@ -8,8 +8,23 @@ import {
 
 import MentalHealthIMG1 from "../assets/HomeIMG/Rae-Lil-Black-Biography-Wiki-Age-Height-Career-Photos-And-More.jpg";
 import { Link } from "react-router";
+import axios from "axios";
 
 const Celebrities = () => {
+  const [celebrities, setCelebrities] = useState([]);
+
+  useEffect(() => {
+    axios
+      .get(
+        "http://localhost:5100/api/v1/api/category/single-category/drugs-and-medication",
+      )
+      .then((res) => {
+        setCelebrities(res.data.data.subproduct);
+      })
+      .catch((err) => {
+        console.log(err);
+      });
+  }, []);
   let CelebritiesProduct = [
     {
       id: 1,
@@ -465,21 +480,54 @@ const Celebrities = () => {
   const [currentPage, setCurrentPage] = useState(1);
   const productsPerPage = 8;
 
-  const totalPages = Math.ceil(CelebritiesProduct.length / productsPerPage);
+  const totalPages = Math.ceil(celebrities.length / productsPerPage);
 
   const indexOfLastProduct = currentPage * productsPerPage;
   const indexOfFirstProduct = indexOfLastProduct - productsPerPage;
 
-  const currentProducts = CelebritiesProduct.slice(
+  const currentProducts = celebrities.slice(
     indexOfFirstProduct,
     indexOfLastProduct,
   );
- useEffect(() => {
+  useEffect(() => {
     window.scrollTo({
       top: 0,
       behavior: "smooth",
     });
   }, [currentPage]);
+  const getPagination = () => {
+    const pages = [];
+
+    if (totalPages <= 7) {
+      return Array.from({ length: totalPages }, (_, i) => i + 1);
+    }
+
+    if (currentPage <= 4) {
+      pages.push(1, 2, 3, 4, 5, "...", totalPages);
+    } else if (currentPage >= totalPages - 3) {
+      pages.push(
+        1,
+        "...",
+        totalPages - 4,
+        totalPages - 3,
+        totalPages - 2,
+        totalPages - 1,
+        totalPages,
+      );
+    } else {
+      pages.push(
+        1,
+        "...",
+        currentPage - 1,
+        currentPage,
+        currentPage + 1,
+        "...",
+        totalPages,
+      );
+    }
+
+    return pages;
+  };
   return (
     <>
       <div className=" mb-20 mt-7">
@@ -518,17 +566,19 @@ const Celebrities = () => {
               </li>
 
               {/* Page Numbers */}
-              {[...Array(totalPages)].map((_, index) => (
+              {getPagination().map((page, index) => (
                 <li
-                  key={index}
-                  onClick={() => setCurrentPage(index + 1)}
-                  className={`px-4 py-2 rounded-md cursor-pointer font-medium ${
-                    currentPage === index + 1
-                      ? "bg-blue-600 text-white"
-                      : "text-gray-800"
+                  key={`${page}-${index}`}
+                  onClick={() => page !== "..." && setCurrentPage(page)}
+                  className={`px-4 py-2 rounded-md font-medium ${
+                    page === "..."
+                      ? "cursor-default text-gray-500"
+                      : currentPage === page
+                        ? "bg-blue-600 text-white cursor-pointer"
+                        : "text-gray-800 cursor-pointer"
                   }`}
                 >
-                  {index + 1}
+                  {page}
                 </li>
               ))}
 
@@ -536,7 +586,6 @@ const Celebrities = () => {
               <li
                 onClick={() =>
                   currentPage < totalPages && setCurrentPage(currentPage + 1)
-                  
                 }
                 className={`flex items-center gap-2 px-3 py-2 rounded-md cursor-pointer font-bold ${
                   currentPage === totalPages
